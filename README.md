@@ -1,97 +1,278 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# 🍌 TodoMonkey
 
-# Getting Started
+A simple, elderly-friendly todo app built with React Native for iOS.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 🎯 Features
 
-## Step 1: Start Metro
+### **Elderly-Friendly Design**
+- ✅ **Extra Large Text** - 20px base font (40% larger than standard)
+- ✅ **Large Touch Targets** - 60x60px minimum (vs standard 44px)
+- ✅ **High Contrast** - Yellow theme with WCAG AAA compliance
+- ✅ **Simple Interface** - One screen, minimal cognitive load
+- ✅ **VoiceOver Support** - Full accessibility for screen readers
+- ✅ **Haptic Feedback** - Tactile confirmation for all actions
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+### **Fun Elements**
+- 🎉 Confetti celebrations when completing all todos
+- 🐵 Encouraging messages ("Great job!", "You're amazing!")
+- 🎨 Warm yellow color scheme
+- ✨ Smooth animations
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### **Core Functionality**
+- ➕ Add todos with large text input
+- ✅ Complete todos with celebrations
+- 🗑️ Delete todos easily
+- 💾 Local storage (no account needed)
+- 🔒 Privacy-first (data never leaves device)
+- ♾️ Unlimited todos
 
-```sh
-# Using npm
+## 📸 Screenshots
+
+<div align="center">
+  <img src="screenshots/screenshot-1.png" alt="Empty state" width="200"/>
+  <img src="screenshots/screenshot-2.png" alt="Active todos" width="200"/>
+  <img src="screenshots/screenshot-3.png" alt="Completed todos" width="200"/>
+  <img src="screenshots/screenshot-4.png" alt="Celebration" width="200"/>
+</div>
+
+<p align="center">
+  <em>Clean interface • Easy-to-read list • Check off tasks • Celebrate success!</em>
+</p>
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 20.x or higher
+- Xcode 15.0+ (for iOS development)
+- CocoaPods 1.14.0+
+- iOS device or simulator
+
+### Installation
+
+```bash
+# Navigate to project
+cd TodoMonkey
+
+# Install dependencies
+npm install
+
+# Install iOS dependencies
+cd ios && pod install && cd ..
+
+# Start Metro bundler
 npm start
 
-# OR using Yarn
-yarn start
+# Run on iOS (in new terminal)
+npm run ios
 ```
 
-## Step 2: Build and run your app
+### First-Time Setup
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+1. **Configure Xcode Signing**
+   ```bash
+   open ios/TodoMonkey.xcworkspace
+   ```
+   - Select TodoMonkey target
+   - Go to "Signing & Capabilities"
+   - Select your development team
 
-### Android
+2. **Run on Device**
+   - Connect your iPhone via USB
+   - Select your device in Xcode
+   - Click Run button
 
-```sh
-# Using npm
-npm run android
+## 📱 Usage
 
-# OR using Yarn
-yarn android
+### Adding Todos
+
+1. Type your todo in the large text field
+2. Tap the green + button to add
+3. Your todo appears in the list!
+
+### Completing Todos
+
+- Tap the checkbox next to any todo
+- When all todos are complete, enjoy the celebration! 🎉
+
+### Deleting Todos
+
+- Tap the trash icon 🗑️ next to any todo
+- Todo is immediately removed
+
+## 🏗️ Project Structure
+
+```
+TodoMonkey/
+├── src/
+│   ├── components/      # UI components
+│   │   ├── TodoItem.tsx
+│   │   ├── TodoInput.tsx
+│   │   ├── EmptyState.tsx
+│   │   └── CelebrationOverlay.tsx
+│   ├── screens/         # Screen components
+│   │   └── HomeScreen.tsx
+│   ├── services/        # Business logic
+│   │   └── todoStorage.ts
+│   ├── hooks/           # Custom hooks
+│   │   └── useTodos.ts
+│   ├── theme/           # Design system
+│   │   ├── colors.ts
+│   │   ├── typography.ts
+│   │   ├── spacing.ts
+│   │   └── index.ts
+│   ├── types/           # TypeScript definitions
+│   │   └── index.ts
+│   └── utils/           # Utilities
+│       ├── haptics.ts
+│       ├── encouragement.ts
+│       └── accessibility.ts
+├── ios/                 # iOS native code
+├── memory-bank/         # Project documentation
+└── App.tsx              # Root component
 ```
 
-### iOS
+## 🎨 Design System
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+### Colors
+- **Primary**: #FFD700 (Gold)
+- **Success**: #228B22 (Forest Green)
+- **Accent**: #8B4513 (Saddle Brown)
+- **Background**: #FFFEF0 (Warm White)
+- **Text**: High contrast for WCAG AAA compliance
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+### Typography
+- **Base**: 20px (body text)
+- **Medium**: 24px (emphasized text)
+- **Large**: 28px (section headers)
+- **XLarge**: 32px (screen titles)
 
-```sh
-bundle install
-```
+### Spacing
+- **Touch Targets**: 60x60px minimum
+- **Padding**: 16-32px generous spacing
+- **Margins**: 12-48px between elements
 
-Then, and every time you update your native dependencies, run:
+## 🔧 Development
 
-```sh
-bundle exec pod install
-```
+### Running the App
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+```bash
+# Start Metro
+npm start
 
-```sh
-# Using npm
+# Run on iOS
 npm run ios
 
-# OR using Yarn
-yarn ios
+# Run on specific device
+npm run ios -- --device "iPhone Name"
+
+# Type checking
+npx tsc --noEmit
+
+# Linting
+npm run lint
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+### Testing
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+```bash
+# Run tests
+npm test
 
-## Step 3: Modify your app
+# Run tests in watch mode
+npm test -- --watch
+```
 
-Now that you have successfully run the app, let's make changes!
+## 📦 Dependencies
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+### Core
+- react-native: 0.84.1
+- react: 19.2.3
+- typescript: 5.8.3
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+### Features
+- @react-native-async-storage/async-storage - Local storage
+- react-native-haptic-feedback - Haptic feedback
+- react-native-confetti-cannon - Celebration confetti
+- react-native-gesture-handler - Gesture support
+- react-native-safe-area-context - Safe area handling
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## 🎯 Architecture
 
-## Congratulations! :tada:
+### Design Patterns
+- **Custom Hooks**: State management with `useTodos`
+- **Service Layer**: Business logic in `todoStorage`
+- **Component Composition**: Reusable UI components
+- **Theme System**: Centralized design tokens
+- **Accessibility First**: VoiceOver support throughout
 
-You've successfully run and modified your React Native App. :partying_face:
+### Key Features
+- **Unlimited Todos**: No artificial limits
+- **Local-Only Storage**: Privacy-focused, no cloud sync
+- **Haptic Feedback**: Tactile confirmation for all actions
+- **Confetti Celebration**: Delightful animation when all todos complete
+- **Elderly-Friendly**: Large fonts, big buttons, high contrast
 
-### Now what?
+## 🎯 Roadmap
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+### MVP (Current) ✅
+- [x] Core todo functionality
+- [x] Elderly-friendly UI
+- [x] Accessibility support
+- [x] Celebrations
+- [x] Unlimited todos
+- [x] Local storage
 
-# Troubleshooting
+### Future Features
+- [ ] Settings screen (text size, sounds, haptics)
+- [ ] In-app purchase (premium features)
+- [ ] Custom themes
+- [ ] Daily streak tracking
+- [ ] iCloud sync (optional)
+- [ ] iPad support
+- [ ] Widgets
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+## 📄 License
 
-# Learn More
+Private - All rights reserved
 
-To learn more about React Native, take a look at the following resources:
+## 👥 Target Audience
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Adults aged 60+ who want a simple, accessible todo app with:
+- Large, readable text
+- Simple, uncluttered interface
+- Easy-to-tap buttons
+- Encouraging, positive feedback
+- No complicated features
+
+## 🆘 Troubleshooting
+
+### Build Errors
+- Clean build: `cd ios && rm -rf build && cd ..`
+- Reinstall pods: `cd ios && pod install && cd ..`
+- Reinstall node modules: `rm -rf node_modules && npm install`
+
+### App Won't Run
+- Check Xcode signing configuration
+- Ensure development team is selected
+- Try opening in Xcode: `open ios/TodoMonkey.xcworkspace`
+
+### Confetti Not Showing
+- Ensure all todos are completed
+- Check that gesture handler is properly installed
+- Try restarting the app
+
+## 📞 Support
+
+For issues or questions, check the memory-bank/ documentation folder for detailed technical context.
+
+## 🏆 Why TodoMonkey?
+
+TodoMonkey was designed specifically for elderly users who need:
+- **Simplicity**: One screen, clear purpose
+- **Accessibility**: Large text, high contrast, VoiceOver support
+- **Encouragement**: Positive feedback and celebrations
+- **Privacy**: All data stays on device
+- **Reliability**: Simple, tested, no complex features
+
+Perfect for seniors who want to stay organized without the complexity of modern apps!

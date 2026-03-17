@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TodoMonkey - Simple, accessible todo list app designed for seniors and elderly users. Large text, easy to use, privacy-focused.">
+    <meta name="keywords" content="todo app, senior-friendly, elderly, accessible, simple, privacy, iOS">
+    <title>TodoMonkey - Simple Todos for Seniors</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Screenshots Section */
+        .screenshots {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #FFFEF0 0%, #FFF9E6 100%);
+        }
+
+        .screenshots h2 {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .section-description {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #5D4E37;
+            margin-bottom: 48px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .screenshot-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .screenshot-item {
+            background: white;
+            border-radius: 16px;
+            padding: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .screenshot-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .screenshot-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 2px solid #FFD700;
+        }
+
+        .screenshot-caption {
+            text-align: center;
+            margin-top: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #5D4E37;
+        }
+
+        @media (max-width: 1200px) {
+            .screenshot-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .screenshot-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-section">
+                <h1>🐵 TodoMonkey</h1>
+                <p class="tagline">Simple Todos for Seniors</p>
+            </div>
+            <nav>
+                <a href="#features">Features</a>
+                <a href="#download">Download</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="support.html">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>The Easiest Todo App for Seniors</h2>
+                <p class="hero-description">
+                    TodoMonkey is designed specifically for elderly users who want a simple, 
+                    clear way to manage their daily tasks. No complicated features, no tiny text, 
+                    no confusion—just your todos, beautifully simple.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#download" class="btn btn-primary">Download on App Store</a>
+                    <a href="#features" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="screenshots">
+            <div class="container">
+                <h2>See TodoMonkey in Action</h2>
+                <p class="section-description">Simple, clear, and easy to use—designed specifically for seniors.</p>
+                <div class="screenshot-grid">
+                    <div class="screenshot-item">
+                        <img src="assets/screenshots/screenshot-1.png" alt="TodoMonkey empty state with large text input" loading="lazy">
+                        <p class="screenshot-caption">Clean, simple interface</p>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/screenshots/screenshot-2.png" alt="TodoMonkey with active todo items" loading="lazy">
+                        <p class="screenshot-caption">Easy-to-read todo list</p>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/screenshots/screenshot-3.png" alt="TodoMonkey with completed todos" loading="lazy">
+                        <p class="screenshot-caption">Check off completed tasks</p>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/screenshots/screenshot-4.png" alt="TodoMonkey celebration with confetti" loading="lazy">
+                        <p class="screenshot-caption">Celebrate your success!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Designed for Simplicity</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">👁️</div>
+                        <h3>Extra Large Text</h3>
+                        <p>40% larger text than standard apps makes reading effortless, even without glasses.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👆</div>
+                        <h3>Big Touch Targets</h3>
+                        <p>Generous button sizes (60px) make tapping easy and accurate every time.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>High Contrast</h3>
+                        <p>WCAG AAA compliant colors ensure perfect readability in any lighting.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>100% Private</h3>
+                        <p>Your todos stay on your device. No cloud, no accounts, no tracking.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Works Offline</h3>
+                        <p>No internet needed. Your todos are always available, anywhere.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎉</div>
+                        <h3>Encouraging</h3>
+                        <p>Celebrate every completed task with cheerful confetti and positive messages.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">♿</div>
+                        <h3>VoiceOver Ready</h3>
+                        <p>Full support for iOS VoiceOver screen reader for visually impaired users.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h3>One-Time Purchase</h3>
+                        <p>Pay once, use forever. No subscriptions, no hidden fees.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="download">
+            <div class="container">
+                <h2>Get TodoMonkey Today</h2>
+                <p class="download-description">
+                    Available now on the Apple App Store for iPhone and iPad.
+                </p>
+                <div class="download-badge">
+                    <a href="https://apps.apple.com/app/todomonkey" class="app-store-badge" aria-label="Download on the App Store">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                    </a>
+                </div>
+                <p class="pricing">One-time purchase • No subscriptions</p>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2>What Users Say</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p class="quote">"Finally, a todo app I can actually read! The large text is perfect for my eyes."</p>
+                        <p class="author">— Margaret, 72</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"So simple my grandmother uses it every day. She loves the confetti celebrations!"</p>
+                        <p class="author">— James, 45</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"No complicated setup, no accounts. Just open and start using. Perfect."</p>
+                        <p class="author">— Robert, 68</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <h2>About TodoMonkey</h2>
+                <p>
+                    TodoMonkey was created with love by <a href="http://businessangelsweb.com/" target="_blank" rel="noopener">Business Angels Web Co.</a>, 
+                    a company dedicated to building accessible, user-friendly applications for everyone.
+                </p>
+                <p>
+                    We believe technology should be simple, respectful, and empowering—especially for 
+                    seniors who deserve apps designed with their needs in mind.
+                </p>
+                <div class="links">
+                    <a href="about.html">Learn More About Us</a>
+                    <a href="support.html">Get Support</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TodoMonkey</h4>
+                    <p>Simple todos for seniors</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="support.html">Support</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:support@businessangelsweb.com">support@businessangelsweb.com</a></li>
+                        <li><a href="http://businessangelsweb.com/" target="_blank" rel="noopener">Business Angels Web Co.</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Business Angels Web Co. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
