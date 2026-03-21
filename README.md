@@ -9,7 +9,7 @@ A simple, elderly-friendly todo app built with React Native for iOS.
 - ✅ **Large Touch Targets** - 60x60px minimum (vs standard 44px)
 - ✅ **High Contrast** - Yellow theme with WCAG AAA compliance
 - ✅ **Simple Interface** - One screen, minimal cognitive load
-- ✅ **VoiceOver Support** - Full accessibility for screen readers
+- ✅ **Accessibility Support** - Full support for iOS accessibility features
 - ✅ **Haptic Feedback** - Tactile confirmation for all actions
 
 ### **Fun Elements**
@@ -204,7 +204,7 @@ npm test -- --watch
 - **Service Layer**: Business logic in `todoStorage`
 - **Component Composition**: Reusable UI components
 - **Theme System**: Centralized design tokens
-- **Accessibility First**: VoiceOver support throughout
+- **Accessibility First**: Full accessibility support throughout
 
 ### Key Features
 - **Unlimited Todos**: No artificial limits
@@ -270,7 +270,7 @@ For issues or questions, check the memory-bank/ documentation folder for detaile
 
 TodoMonkey was designed specifically for elderly users who need:
 - **Simplicity**: One screen, clear purpose
-- **Accessibility**: Large text, high contrast, VoiceOver support
+- **Accessibility**: Large text, high contrast, full accessibility support
 - **Encouragement**: Positive feedback and celebrations
 - **Privacy**: All data stays on device
 - **Reliability**: Simple, tested, no complex features

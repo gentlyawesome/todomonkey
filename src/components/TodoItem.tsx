@@ -5,7 +5,6 @@
  * - Large checkbox for completion
  * - Large text display
  * - Swipe-to-delete gesture
- * - Full accessibility support
  */
 
 import React from 'react';
@@ -18,11 +17,6 @@ import {
 } from 'react-native';
 import { TodoItemProps } from '../types';
 import { theme } from '../theme';
-import {
-  getTodoAccessibilityLabel,
-  getTodoAccessibilityHint,
-  getCheckboxAccessibilityProps,
-} from '../utils/accessibility';
 import { haptics } from '../utils/haptics';
 
 export const TodoItem: React.FC<TodoItemProps> = ({
@@ -46,11 +40,6 @@ export const TodoItem: React.FC<TodoItemProps> = ({
       <Pressable
         style={styles.todoContent}
         onPress={handleComplete}
-        {...getCheckboxAccessibilityProps(
-          getTodoAccessibilityLabel(todo.text, todo.completed),
-          todo.completed,
-          getTodoAccessibilityHint(todo.completed)
-        )}
       >
         {/* Checkbox */}
         <View style={[
@@ -78,10 +67,6 @@ export const TodoItem: React.FC<TodoItemProps> = ({
       <TouchableOpacity
         style={styles.deleteButton}
         onPress={handleDelete}
-        accessible={true}
-        accessibilityLabel="Delete todo"
-        accessibilityHint={`Delete ${todo.text}`}
-        accessibilityRole="button"
       >
         <Text style={styles.deleteText}>🗑️</Text>
       </TouchableOpacity>

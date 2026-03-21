@@ -93,8 +93,6 @@ export interface ButtonProps {
   size?: 'small' | 'medium' | 'large';
   disabled?: boolean;
   icon?: string;
-  accessibilityLabel?: string;
-  accessibilityHint?: string;
 }
 
 /**

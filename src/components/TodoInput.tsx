@@ -4,7 +4,6 @@
  * Simple input field for adding new todos with:
  * - Large text input
  * - Add button
- * - Full accessibility support
  */
 
 import React, { useState } from 'react';
@@ -19,7 +18,6 @@ import {
 } from 'react-native';
 import { TodoInputProps } from '../types';
 import { theme } from '../theme';
-import { getInputAccessibilityProps, getButtonAccessibilityProps } from '../utils/accessibility';
 import { haptics } from '../utils/haptics';
 
 export const TodoInput: React.FC<TodoInputProps> = ({ onAdd }) => {
@@ -52,11 +50,6 @@ export const TodoInput: React.FC<TodoInputProps> = ({ onAdd }) => {
           maxLength={500}
           returnKeyType="done"
           onSubmitEditing={handleAdd}
-          {...getInputAccessibilityProps(
-            'Todo input',
-            'Type your todo here',
-            text
-          )}
         />
 
         {/* Add Button */}
@@ -67,10 +60,6 @@ export const TodoInput: React.FC<TodoInputProps> = ({ onAdd }) => {
           ]}
           onPress={handleAdd}
           disabled={text.trim().length === 0}
-          {...getButtonAccessibilityProps(
-            'Add todo',
-            'Double tap to add this todo to your list'
-          )}
         >
           <Text style={styles.addButtonText}>+</Text>
         </TouchableOpacity>

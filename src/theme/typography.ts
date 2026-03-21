@@ -44,7 +44,7 @@ export const typography = {
   },
   
   // Font Families
-  // iOS will use SF Pro by default, which is excellent for accessibility
+  // iOS will use SF Pro by default
   families: {
     default: 'System',
     monospace: 'Courier',

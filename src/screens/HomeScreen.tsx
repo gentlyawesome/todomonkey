@@ -25,7 +25,6 @@ import { EmptyState } from '../components/EmptyState';
 import { CelebrationOverlay } from '../components/CelebrationOverlay';
 import { theme } from '../theme';
 import { haptics } from '../utils/haptics';
-import { announceTodoCompleted } from '../utils/accessibility';
 import { getRandomEncouragement } from '../utils/encouragement';
 
 export const HomeScreen: React.FC = () => {
@@ -43,7 +42,6 @@ export const HomeScreen: React.FC = () => {
       const encouragement = getRandomEncouragement();
       setCelebrationMessage(`${encouragement.emoji} ${encouragement.text}`);
       setShowCelebration(true);
-      announceTodoCompleted(todo.text);
       
       // Hide celebration after 2 seconds
       setTimeout(() => {
