@@ -2,6 +2,21 @@
 
 A simple, elderly-friendly todo app built with React Native for iOS.
 
+## 📲 Download
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/todomonkey/id6760680401">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="60">
+  </a>
+</p>
+
+<p align="center">
+  <strong>🎉 TodoMonkey is now available on the App Store!</strong><br>
+  <em>Simple, accessible todo management designed specifically for seniors.</em>
+</p>
+
+---
+
 ## 🎯 Features
 
 ### **Elderly-Friendly Design**
@@ -9,7 +24,7 @@ A simple, elderly-friendly todo app built with React Native for iOS.
 - ✅ **Large Touch Targets** - 60x60px minimum (vs standard 44px)
 - ✅ **High Contrast** - Yellow theme with WCAG AAA compliance
 - ✅ **Simple Interface** - One screen, minimal cognitive load
-- ✅ **Accessibility Support** - Full support for iOS accessibility features
+- ✅ **Easy to Use** - Intuitive design that works for everyone
 - ✅ **Haptic Feedback** - Tactile confirmation for all actions
 
 ### **Fun Elements**
@@ -125,10 +140,8 @@ TodoMonkey/
 │   │   └── index.ts
 │   └── utils/           # Utilities
 │       ├── haptics.ts
-│       ├── encouragement.ts
-│       └── accessibility.ts
+│       └── encouragement.ts
 ├── ios/                 # iOS native code
-├── memory-bank/         # Project documentation
 └── App.tsx              # Root component
 ```
 
@@ -204,7 +217,7 @@ npm test -- --watch
 - **Service Layer**: Business logic in `todoStorage`
 - **Component Composition**: Reusable UI components
 - **Theme System**: Centralized design tokens
-- **Accessibility First**: Full accessibility support throughout
+- **User-Friendly**: Intuitive design throughout
 
 ### Key Features
 - **Unlimited Todos**: No artificial limits
@@ -218,7 +231,7 @@ npm test -- --watch
 ### MVP (Current) ✅
 - [x] Core todo functionality
 - [x] Elderly-friendly UI
-- [x] Accessibility support
+- [x] Easy-to-use interface
 - [x] Celebrations
 - [x] Unlimited todos
 - [x] Local storage
@@ -264,13 +277,13 @@ Adults aged 60+ who want a simple, accessible todo app with:
 
 ## 📞 Support
 
-For issues or questions, check the memory-bank/ documentation folder for detailed technical context.
+For issues or questions, check the docs/ folder for detailed information or contact support.
 
 ## 🏆 Why TodoMonkey?
 
 TodoMonkey was designed specifically for elderly users who need:
 - **Simplicity**: One screen, clear purpose
-- **Accessibility**: Large text, high contrast, full accessibility support
+- **Easy to Use**: Large text, high contrast, intuitive interface
 - **Encouragement**: Positive feedback and celebrations
 - **Privacy**: All data stays on device
 - **Reliability**: Simple, tested, no complex features
